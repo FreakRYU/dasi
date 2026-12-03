@@ -1,0 +1,4 @@
+:HL["/dasi/_next/static/chunks/0wnml434spbrb.css","style"]
+:HL["/dasi/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"4YZ7ISW0bvHGf5nP6ergc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
